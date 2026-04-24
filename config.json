@@ -1,0 +1,77 @@
+{
+  "language": {
+    "tts_lang": "fr",
+    "ocr_lang": "fra+eng",
+    "translation_target": "fr",
+    "translation_source": "auto"
+  },
+  "tts": {
+    "rate": 0,
+    "volume": 1.0,
+    "voice_index": 0
+  },
+  "detection": {
+    "model": "yolov8n.pt",
+    "confidence_threshold": 0.5,
+    "max_detections": 10,
+    "announce_interval": 4.0
+  },
+  "ocr": {
+    "enabled": true,
+    "interval": 5.0,
+    "save_to_file": false,
+    "output_file": "ocr_output.txt",
+    "min_confidence": 60
+  },
+  "translation": {
+    "enabled": true,
+    "provider": "deep_translator"
+  },
+  "guidance": {
+    "enabled": true
+  },
+  "camera": {
+    "device_index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30
+  },
+  "audio": {
+    "enabled": true,
+    "loud_threshold": 0.35,
+    "sudden_threshold": 0.25,
+    "cooldown": 3.0
+  },
+  "face_recognition": {
+    "enabled": false,
+    "confidence_threshold": 0.5,
+    "announce_interval": 5.0,
+    "groups": ["Famille", "Amis", "Collègues", "Voisins", "Autres"]
+  },
+  "api_server": {
+    "host": "0.0.0.0",
+    "port": 8000
+  },
+  "navigation": {
+    "enabled": true,
+    "arrival_radius": 20.0,
+    "guidance_interval": 10.0
+  },
+  "voice_commands": {
+    "enabled": true,
+    "language": "fr-FR",
+    "use_offline": false
+  },
+  "emergency": {
+    "contact_name": "Contact d'urgence",
+    "contact_phone": ""
+  },
+  "statistics": {
+    "enabled": true,
+    "suggest_on_startup": true
+  },
+  "discrete_mode": {
+    "enabled": false,
+    "visual_alerts_only": false
+  }
+}
